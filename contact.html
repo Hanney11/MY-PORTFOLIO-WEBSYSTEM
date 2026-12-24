@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Hanney Tundag</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">HT</a>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html"> Home </a></li>
+                <li><a href="about.html"> About </a></li>
+                <li><a href="projects.html"> Projects </a></li>
+                <li><a href="contact.html"> Contacts </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out to me!</p>
+
+            <form id="contact-form" class="contact-form">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+               
+                    <label for="message">Message:</label>
+                    <textarea type="text" id="message" rows="5" placeholder="Your Message" name="message"></textarea>
+                    
+                    <button type="submit" class="btn">Send Message</button>
+                    <p id="form-messaging"></p>
+
+                    <div class="contact-info">
+                        <p><strong>Email:</strong> tundaghanney@gmail.com</p>
+                        <p><strong>Phone:</strong> (+63) 9915548423</p>
+                        <p><strong>GitHub:</strong> <a href="https://github.com/Hanney11" target="_blank">https://github.com/Hanney11</a></p>
+                        <p><strong>Facebook:</strong> <a href="https://www.facebook.com/honey.tundag.3" target="_blank">https://www.facebook.com/honey.tundag.3</a></p>
+                    </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Hanney Tundag. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
